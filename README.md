@@ -17,7 +17,6 @@
 
 ## About Me
 
-I'm **Braison Wabwire**, a Computer Science graduate from **Maseno University**, where I earned **First Class Honours** in 2025.
 
 I'm passionate about using technology to solve real-world problems, with interests spanning software development, mobile applications, cybersecurity, and user-centered digital experiences.
 
