@@ -5,7 +5,6 @@
 
 ### Computer Science Graduate | Software Developer | Mobile App Enthusiast | Cybersecurity Learner
 
-**First Class Honours — Maseno University, Kenya**
 
 *Building practical digital solutions, exploring new technologies, and continuously improving my craft.*
 
