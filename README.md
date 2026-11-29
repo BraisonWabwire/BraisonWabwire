@@ -23,7 +23,6 @@ I'm passionate about using technology to solve real-world problems, with interes
 My journey combines academic knowledge, hands-on project experience, independent learning, and a desire to build technology that makes a meaningful difference.
 
 - **Education:** BSc Computer Science — Maseno University
-- **Achievement:** First Class Honours, Class of 2025
 - **Location:** Kenya
 - **Development Interest:** Mobile and web applications
 - **Currently Exploring:** Cybersecurity and practical security labs
@@ -113,10 +112,6 @@ Contributed to a collaborative academic project exploring how digital systems ca
 
 ### Bachelor of Science in Computer Science
 **Maseno University | 2021–2025**
-
-**First Class Honours**
-
-Recognized in Maseno University's official 2025 graduation records.
 
 ### Microsoft Learn
 
